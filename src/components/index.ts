@@ -11,3 +11,6 @@ export { MoodSelector } from './MoodSelector';
 export { TagInput } from './TagInput';
 export { PhotoPicker } from './PhotoPicker';
 export { PlatformShadow } from './PlatformShadow';
+export { Chip } from './Chip';
+export { Divider } from './Divider';
+export { StatBadge } from './StatBadge';
