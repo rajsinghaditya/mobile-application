@@ -95,4 +95,4 @@ export const darkColors = {
   skeleton: '#3C4043',
 } as const;
 
-export type AppColors = typeof lightColors;
+export type AppColors = typeof lightColors | typeof darkColors;
