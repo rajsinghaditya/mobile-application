@@ -282,7 +282,7 @@ export default function SettingsScreen() {
                 value={settings.darkMode}
                 onValueChange={handleDarkModeToggle}
                 trackColor={{ false: colors.border, true: colors.primary }}
-                thumbColor={Platform.OS === 'android' ? (settings.darkMode ? colors.primary : colors.gray500 ?? '#9AA0A6') : undefined}
+                thumbColor={Platform.OS === 'android' ? (settings.darkMode ? colors.primary : colors.placeholder) : undefined}
               />
             }
             isLast
